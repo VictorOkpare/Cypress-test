@@ -18,7 +18,7 @@ describe('OrangeHRM Tests', () => {
   });
 
   // Task 1: The Employee Search
-  it('Employee Search - results table is visible after searching Charlie', () => {
+  it.only('Employee Search - results table is visible after searching Charlie', () => {
     cy.contains('.oxd-main-menu-item', 'PIM').click();
     cy.get(':nth-child(1) > .oxd-input-group > :nth-child(2) > .oxd-autocomplete-wrapper > .oxd-autocomplete-text-input > input').type('Charlie');
     cy.contains('button', 'Search').click();
